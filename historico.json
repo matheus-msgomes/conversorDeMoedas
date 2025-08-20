@@ -1,0 +1,11 @@
+[
+  {
+    "moeda_base": "USD",
+    "moeda_a_ser_convertida": {
+      "ARS": 1292.33
+    },
+    "valor_a_ser_convertido": 40.0,
+    "resultado": 51693.2,
+    "data_hora": "19/08/2025 21:11:50"
+  }
+]
